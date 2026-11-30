@@ -13,11 +13,17 @@ To find out, I used a fictional company, Fieldnote (a scheduling app for trades 
 - **The people who rarely open gain the most.** Light users open about 1 in 5 emails, yet the emails lift their renewal by 6 points
 - **It's worth about $894K a year** in revenue that would otherwise leave
 
-![Open rates make the emails look three times as effective](charts/01_open_rates_overstate.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_open_rates_overstate_dark.png">
+  <img alt="Open rates make the emails look three times as effective" src="charts/01_open_rates_overstate.png">
+</picture>
 
 **How to read it:** the grey bar is what an open-rate report would credit the emails with (+11.9 points). The blue bar is their real effect, measured against customers chosen at random to get no emails (+3.9 points).
 
-![Low-use accounts gain the most from the emails, and open them least](charts/02_who_the_emails_help.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/02_who_the_emails_help_dark.png">
+  <img alt="Low-use accounts gain the most from the emails, and open them least" src="charts/02_who_the_emails_help.png">
+</picture>
 
 ## What I'd do
 

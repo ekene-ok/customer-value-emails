@@ -19,6 +19,7 @@ b.hbar(ax, ["Open-rate report", "Holdout test"], d.points.tolist(), {1}, lambda 
 b.titles(fig, "Open rates make the emails look three times as effective",
          "Increase in renewal rate credited to the emails, percentage points, measured two ways")
 b.credit(fig, SRC)
+b.note_after(ax, f"+{d.points.iloc[1]:.1f} pts", f"the real effect: about {d.points.iloc[1] / d.points.iloc[0]:.0%} of the report")
 b.save(fig, OUT / "01_open_rates_overstate.png")
 
 # Chart 2: lift by usage tier, with how often each tier opens
