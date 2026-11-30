@@ -13,7 +13,7 @@ SRC = "Simulated data for Fieldnote (fictional), 8,000 accounts, 10% random hold
 
 # Chart 1: open-rate reporting against the holdout
 d = pd.read_csv(RES / "open_rate_vs_holdout.csv")
-fig, ax = b.chart(height=3.6, label_in=2.1)
+fig, ax = b.chart(height=3.6, label_in=2.3)
 b.hbar(ax, ["Open-rate report", "Holdout test"], d.points.tolist(), {1}, lambda v: f"+{v:.1f} pts", HL,
        sublabels=["accounts that open vs rarely open", "emailed vs a random no-email group"])
 b.titles(fig, "Open rates make the emails look three times as effective",
